@@ -25,9 +25,34 @@
                 android:layout_alignParentStart="true"
                 android:layout_alignParentTop="true"
                 android:padding="16dp"
-                android:text="Score: 0"
+                android:text="0 m"
                 android:textColor="@android:color/white"
                 android:textSize="20sp" />
+
+            <LinearLayout
+                android:id="@+id/coinsLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentTop="true"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_coin" />
+
+                <TextView
+                    android:id="@+id/coinsTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="0"
+                    android:textColor="@android:color/white"
+                    android:textSize="20sp" />
+            </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/livesLayout"
@@ -105,7 +130,16 @@
             android:id="@+id/finalScoreTextView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="This is your score: 0"
+            android:text="Score: 0 m"
+            android:textColor="@android:color/white"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/finalCoinsTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Coins: 0"
             android:textColor="@android:color/white"
             android:textSize="24sp" />
 

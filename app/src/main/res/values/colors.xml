@@ -2,4 +2,14 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Space Theme Colors -->
+    <color name="space_dark_background">#0A0A22</color>
+    <color name="space_primary_accent">#FFC107</color> <!-- Bright Yellow -->
+    <color name="space_secondary_accent">#00BCD4</color> <!-- Cyan -->
+    <color name="space_text_primary">#FFFFFFFF</color>
+    <color name="space_text_secondary">#B0B0B0</color>
+    <color name="space_button_background">#FFC107</color> <!-- Using Primary Accent for button -->
+    <color name="space_button_text">#0A0A22</color>
+
 </resources>

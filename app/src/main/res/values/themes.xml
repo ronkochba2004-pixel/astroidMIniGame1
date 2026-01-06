@@ -1,9 +1,30 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.MiniGame1" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Theme.MiniGame1" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/space_primary_accent</item>
+        <item name="colorOnPrimary">@color/space_button_text</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/space_secondary_accent</item>
+        <item name="colorOnSecondary">@color/space_text_primary</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/space_dark_background</item>
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">@color/space_dark_background</item>
+        <item name="android:textColor">@color/space_text_primary</item>
+
+        <!-- Button Style -->
+        <item name="materialButtonStyle">@style/SpaceButton</item>
     </style>
 
-    <style name="Theme.MiniGame1" parent="Base.Theme.MiniGame1" />
+    <style name="SpaceButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/space_button_background</item>
+        <item name="android:textColor">@color/space_button_text</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
 </resources>
