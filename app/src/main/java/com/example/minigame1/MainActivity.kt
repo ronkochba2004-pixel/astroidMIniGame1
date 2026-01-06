@@ -29,6 +29,7 @@ import java.util.Random
 
 class MainActivity : AppCompatActivity(), SensorEventListener {
 
+
     private lateinit var gameGrid: GridLayout
     private lateinit var scoreTextView: TextView
     private lateinit var coinsTextView: TextView
